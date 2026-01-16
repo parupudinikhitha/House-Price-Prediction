@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>House Price Prediction</title>
+
+    <!-- CSS LINK (CACHE BUSTER ADDED) -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}?v=5">
+</head>
+
+<body>
+
+<h2>House Price Prediction Form</h2>
+
+<form action="/predict" method="post">
+
+    <label>Under Construction (0 = No, 1 = Yes)</label>
+    <input type="number" name="under_construction" min="0" max="1" required>
+
+    <label>RERA Approved (0 = No, 1 = Yes)</label>
+    <input type="number" name="rera" min="0" max="1" required>
+
+    <label>BHK</label>
+    <input type="number" name="bhk" required>
+
+    <label>Size (sqft)</label>
+    <input type="number" name="size" required>
+
+    <label>Ready To Move (0 = No, 1 = Yes)</label>
+    <input type="number" name="ready_to_move" min="0" max="1" required>
+
+    <label>Resale (0 = No, 1 = Yes)</label>
+    <input type="number" name="resale" min="0" max="1" required>
+
+    <label>Longitude</label>
+    <input type="number" step="any" name="longitude" required>
+
+    <label>Latitude</label>
+    <input type="number" step="any" name="latitude" required>
+
+    <button type="submit">Predict Price</button>
+</form>
+
+{% if prediction_text %}
+    <h3 class="result">{{ prediction_text }}</h3>
+{% endif %}
+
+</body>
+</html>

@@ -38,7 +38,7 @@ deactivate () {
 # unset irrelevant variables
 deactivate nondestructive
 
-VIRTUAL_ENV="C:\Users\91630\OneDrive\Documents\GitHub\desktop-tutorial\House-price-prediction1-main\venv"
+VIRTUAL_ENV="D:\House-price-prediction1-main\venv"
 export VIRTUAL_ENV
 
 _OLD_VIRTUAL_PATH="$PATH"

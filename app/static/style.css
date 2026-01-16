@@ -1,0 +1,111 @@
+/* ================================
+   VIOLET DARK THEME – ALL TEXT WHITE
+   ================================ */
+
+* {
+    box-sizing: border-box;
+}
+
+/* Page background */
+body {
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+    margin: 0;
+    padding: 20px;
+
+    /* Violet gradient background */
+    background: linear-gradient(135deg, #2b1055, #4b1d78, #6a1b9a);
+
+    /* Dark white text */
+    color: #f5f5f5;
+}
+
+/* Heading */
+h2 {
+    text-align: center;
+    color: #f5f5f5;
+    margin-bottom: 20px;
+}
+
+/* Form container */
+form {
+    width: 420px;
+    max-width: 95%;
+    margin: 40px auto;
+    background-color: #1b102b;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 0 20px rgba(186, 104, 200, 0.45);
+}
+
+/* Labels */
+label {
+    font-weight: bold;
+    margin-top: 12px;
+    display: block;
+    color: #f5f5f5;
+}
+
+/* Inputs & dropdowns */
+input,
+select {
+    width: 100%;
+    padding: 10px;
+    margin-top: 6px;
+    margin-bottom: 15px;
+    border-radius: 6px;
+    border: 1px solid #8e24aa;
+    background-color: #2a1248;
+    color: #f5f5f5;
+    font-size: 14px;
+}
+
+/* Placeholder text */
+input::placeholder {
+    color: #d1c4e9;
+}
+
+/* Remove number arrows (Chrome) */
+input::-webkit-outer-spin-button,
+input::-webkit-inner-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+}
+
+/* Button */
+button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 10px;
+    background: linear-gradient(135deg, #8e24aa, #d81b60);
+    color: #ffffff;
+    border: none;
+    border-radius: 25px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+/* Button hover */
+button:hover {
+    background: linear-gradient(135deg, #6a1b9a, #ad1457);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 10px rgba(216, 27, 96, 0.6);
+}
+
+/* Prediction result */
+.result {
+    text-align: center;
+    color: #f5f5f5;
+    margin-top: 25px;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+/* Mobile responsive */
+@media (max-width: 480px) {
+    form {
+        padding: 20px;
+    }
+}
